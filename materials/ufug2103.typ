@@ -30,4 +30,8 @@
     #html.elem("a", attrs: (href: "../files/a3_concepts_beamer.pdf", target: "_blank"))[Assignment 3: Key Concepts and Problem Map]
     #html.elem("div", attrs: (style: "color:#6272A4;font-size:14px;"))[Chapter 3 — determinants]
   ]
+  #html.elem("li")[
+    #html.elem("a", attrs: (href: "../files/ch4_vectorspaces_beamer.pdf", target: "_blank"))[Vector Spaces in One Example]
+    #html.elem("div", attrs: (style: "color:#6272A4;font-size:14px;"))[Chapter 4 review & tutorial — 4.1–4.6 through a single 3 × 4 matrix]
+  ]
 ]
