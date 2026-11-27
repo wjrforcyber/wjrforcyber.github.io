@@ -117,6 +117,7 @@ I am interested in logic synthesis, Boolean algebra, and electronic design autom
 = Other Activities
 
 - Second Place in #link("https://sites.google.com/view/ceda-hk/edathon-2026")[IEEE CEDA EDAthon 2026]
+- TACAS AE Committee Member - 2027
 
 = Posts
 
